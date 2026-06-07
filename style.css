@@ -1,0 +1,70 @@
+header{
+    padding: 60px 20px;
+    color: hsl(177, 52%, 32%);
+}
+header h1{
+    margin-bottom: 10px;
+    color: hsl(177, 100%, 11%);
+    display: flex;
+    justify-content: center;
+}
+.me{
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+section{
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+h2{
+    margin-bottom: 15px;
+    color: hsl(177, 52%, 32%);
+}
+.card{
+    padding: 15px;
+    border-left: 4px solid hsl(170, 79%, 28%);
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+.skills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.skills span{
+    background: #1f2937;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #1f3735;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button: :hover{
+    opacity: .9;
+}
+.profile-pic{
+    display: flex;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 15px;
+}
+img{
+    display: flex;
+    justify-content: center;
+}
